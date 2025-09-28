@@ -1,0 +1,26 @@
+{
+  "name": "giveaway_bot",
+  "version": "1.0.0",
+  "description": "Telegram giveaway bot with PostgreSQL",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test-db": "node scripts/test-db.js",
+    "setup": "bash scripts/setup.sh",
+    "deploy": "bash scripts/deploy.sh",
+    "setup-server": "bash scripts/setup-server.sh"
+  },
+  "keywords": ["telegram", "bot", "giveaway", "postgresql"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.15.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
